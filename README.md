@@ -43,5 +43,4 @@ Currently learning: Python fundamentals.
 
 This repository will be updated as I learn and build more projects.
 
----
-*Learning step by step. Building one project at a time.* 🚀
+*Learning step by step. Building one project at a time.* 
